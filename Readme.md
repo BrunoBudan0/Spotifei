@@ -88,7 +88,7 @@ Configure o banco de dados:
 
 Crie o banco `spotifei` e as tabelas com o script `spotifei_brunobudano.sql`.
 
-Antes de rodar, coloque a senha do seu PostgreSQL na constante `PASSWORD` de `src/main/java/DAO/Conexao.java`: o repositório vem com ela vazia. O usuário padrão é `postgres` e o banco fica em `localhost:5432`.
+Antes de rodar, preencha as constantes `URL`, `USER` e `PASSWORD` de `src/main/java/DAO/Conexao.java` com os dados do seu PostgreSQL: o repositório vem com elas vazias. Exemplo: `URL = "jdbc:postgresql://localhost:5432/spotifei"` e `USER = "postgres"`.
 
 Compile e execute o projeto na IDE de sua preferência.
 
