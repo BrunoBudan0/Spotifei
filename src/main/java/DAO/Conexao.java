@@ -7,9 +7,9 @@ import java.sql.SQLException;
 
 public class Conexao {
     // Constantes de conexão - ajuste conforme suas configurações
-    private static final String URL = "jdbc:postgresql://localhost:5432/spotifei";
-    private static final String USER = "postgres";
-    private static final String PASSWORD = "bru03050";
+    private static final String URL = "";
+    private static final String USER = "";
+    private static final String PASSWORD = "";
     
     // Método para obter a conexão
     public Connection getConnection() throws SQLException {
