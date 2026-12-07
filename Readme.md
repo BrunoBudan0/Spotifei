@@ -80,14 +80,15 @@ Driver JDBC do PostgreSQL adicionado ao projeto
 🔧 Configuração
 Clone o repositório:
 
-bash
-Copiar
-Editar
-git clone (https://github.com/BrunoBudan0/Spotifei.git)
-cd spotifei
+```bash
+git clone https://github.com/BrunoBudan0/Spotifei.git
+cd Spotifei
+```
 Configure o banco de dados:
 
-Crie o banco e as tabelas conforme o script SQL fornecido no projeto (ex: script.sql).
+Crie o banco `spotifei` e as tabelas com o script `spotifei_brunobudano.sql`.
+
+Antes de rodar, coloque a senha do seu PostgreSQL na constante `PASSWORD` de `src/main/java/DAO/Conexao.java`: o repositório vem com ela vazia. O usuário padrão é `postgres` e o banco fica em `localhost:5432`.
 
 Compile e execute o projeto na IDE de sua preferência.
 
@@ -111,4 +112,3 @@ Melhorar design da interface com bibliotecas gráficas mais modernas.
 👨‍💻 Desenvolvedor
 Feito com ❤️ por
 Bruno Budano Mello
-RA: 22.124.006-2
